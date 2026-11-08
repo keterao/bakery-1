@@ -323,8 +323,7 @@ header nav ul li a {
     padding: 20px;
 }
 
-.radio__group,
-.checkbox__group {
+.radio__group {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -337,8 +336,7 @@ header nav ul li a {
     flex-direction: column;
 }
 
-.radio__group input[type="radio"],
-.checkbox__group input[type="checkbox"] {
+.radio__group input[type="radio"] {
     width: 18px;
     height: 18px;
     cursor: pointer;
