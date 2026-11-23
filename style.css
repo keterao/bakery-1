@@ -374,6 +374,46 @@ header nav ul li a {
     resize: none;
 }
 
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+}
+#cart-list li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+    font-size: 18px;
+}
+
+.modal__buttons {
+    display: flex;
+    gap: 15px; /* Отступ между кнопками */
+    margin-top: 20px;
+}
+
+.modal__buttons button {
+    flex: 1; /* Заставляет обе кнопки быть одинаковой ширины (50% на 50%) */
+    padding: 15px 20px;
+    font-size: 20px; /* Делаем шрифт одинаковым */
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+}
+
 @media (max-width: 768px) {
 
     header.container {
@@ -443,5 +483,31 @@ header nav ul li a {
     
     .borders__design {
         font-size: 16px;
+    }
+
+    .modal-content {
+        padding: 20px 15px;
+        width: 100%;
+    }
+
+    .modal-content h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    #cart-list li {
+        font-size: 16px; /* Уменьшаем шрифт в списке товаров */
+    }
+
+    .modal__buttons {
+        flex-direction: column; 
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .modal__buttons button {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
     }
 }

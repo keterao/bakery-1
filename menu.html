@@ -35,16 +35,27 @@
                 <p id="detailed-full-info" class="text__info__detailed">Традиционный чизкейк с легким ванильным вкусом и
                     бархатистой текстурой. Свежая голубика добавляет приятную, едва уловимую кислинку, которая идеально
                     балансирует сладость сливочного сыра.</p>
-                <button class="black__btn__mainsowcase">Add to cart</button>
-                <button class="black__btn__mainsowcase">Order</button>
+                <button class="black__btn__mainsowcase" id="btn-add-to-cart">Add to cart</button>
+                <button class="black__btn__mainsowcase" id="btn-open-cart">Order</button>
             </div>
         </section>
+
+        <div class="container" style="margin-bottom: 30px; display: flex; gap: 10px; align-items: center;">
+            <label for="sort-select" style="font-size: 18px; font-weight: 500;">Сортировать по цене:</label>
+            <select id="sort-select" class="borders__design" style="padding: 8px; font-size: 16px; width: auto;">
+                <option value="default">По умолчанию</option>
+                <option value="asc">Сначала дешевые</option>
+                <option value="desc">Сначала дорогие</option>
+            </select>
+        </div>
 
         <section class="container grid__menu" id="grid-menu">
             <article class="grid__menu__card" data-id="1" data-title="Пончик"
                 data-short-desc="Нежные дрожжевые пончики в яркой розовой глазури с разноцветной посыпкой."
                 data-price="₽150"
-                data-desc="Воздушное и мягкое дрожжевое тесто, покрытое тонким слоем нежной розовой глазури и щедрой порцией кондитерской посыпки. Идеальный выбор для сладкого перекуса, который поднимает настроение с первого укуса.">
+                data-desc="Воздушное и мягкое дрожжевое тесто, покрытое тонким слоем нежной розовой глазури и щедрой порцией кондитерской посыпки. Идеальный выбор для сладкого перекуса, который поднимает настроение с первого укуса."
+                data-full-img="visuals/full_img/result_donuts_full.jpg">
+                
                 <img src="visuals/img_preshow/result_donuts.jpg" alt="" class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Пончики</h3>
                 <p class="grid__menu__card__desc">Нежные дрожжевые пончики в яркой розовой глазури с разноцветной
@@ -52,7 +63,8 @@
             </article>
             <article class="grid__menu__card" data-id="2" data-title="Чизкейк «Шоколадный бум»"
                 data-short-desc="Кремовый чизкейк с плотной шоколадной глазурью и кусочками печенья." data-price="₽380"
-                data-desc="Классический нежный чизкейк на хрустящей песочной основе, щедро покрытый темным шоколадом. Сверху десерт украшен домашним шоколадным печеньем и кубиками молочного шоколада — настоящий праздник для любителей какао.">
+                data-desc="Классический нежный чизкейк на хрустящей песочной основе, щедро покрытый темным шоколадом. Сверху десерт украшен домашним шоколадным печеньем и кубиками молочного шоколада — настоящий праздник для любителей какао."
+                data-full-img="visuals/full_img/result_cookie_cake_full.jpg">
                 <img src="visuals/img_preshow/result_cookie_cake.jpg"
                     alt="Шоколадный чизкейк с печеньем и кусочками шоколада" class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Чизкейк «Шоколадный бум»</h3>
@@ -61,7 +73,8 @@
             </article>
             <article class="grid__menu__card" data-id="3" data-title="Чизкейк «Черничный»"
                 data-short-desc="Классический сливочный чизкейк с шапкой из свежей голубики." data-price="₽350"
-                data-desc="Традиционный чизкейк с легким ванильным вкусом и бархатистой текстурой. Свежая голубика добавляет приятную, едва уловимую кислинку, которая идеально балансирует сладость сливочного сыра.">
+                data-desc="Традиционный чизкейк с легким ванильным вкусом и бархатистой текстурой. Свежая голубика добавляет приятную, едва уловимую кислинку, которая идеально балансирует сладость сливочного сыра."
+                data-full-img="visuals/full_img/result_blue_berry_cheesecake_full.jpg">
                 <img src="visuals/img_preshow/result_blue_berry_cheesecake.jpg"
                     alt="Чизкейк, украшенный свежей голубикой" class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Чизкейк «Черничный»</h3>
@@ -69,7 +82,8 @@
             </article>
             <article class="grid__menu__card" data-id="4" data-title="Мини-кексы «Ганаш»"
                 data-short-desc="Влажные шоколадные кексы, залитые густой шоколадной глазурью." data-price="₽180"
-                data-desc="Насыщенные, невероятно влажные кексы с добавлением темного какао, покрытые блестящей шоколадной глазурью. Идеально сочетаются с чашкой крепкого кофе или свежезаваренного чая.">
+                data-desc="Насыщенные, невероятно влажные кексы с добавлением темного какао, покрытые блестящей шоколадной глазурью. Идеально сочетаются с чашкой крепкого кофе или свежезаваренного чая."
+                data-full-img="visuals/full_img/result_chocolate_cupcake_full.jpg">
                 <img src="visuals/img_preshow/result_chocolate_cupcake.jpg" alt="Шоколадные мини-кексы с глазурью"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Мини-кексы «Ганаш»</h3>
@@ -77,7 +91,8 @@
             </article>
             <article class="grid__menu__card" data-id="5" data-title="Маффины «Шоколадные капли»"
                 data-short-desc="Сдобные маффины с крупными кусочками тающего шоколада внутри." data-price="₽160"
-                data-desc="Классические ванильные маффины с щедрой порцией темных шоколадных капель (каллетс). При выпекании шоколад тает, создавая внутри любимого десерта тягучую шоколадную начинку.">
+                data-desc="Классические ванильные маффины с щедрой порцией темных шоколадных капель (каллетс). При выпекании шоколад тает, создавая внутри любимого десерта тягучую шоколадную начинку."
+                data-full-img="visuals/full_img/result_chocolate_cake_full.jpg">
                 <img src="visuals/img_preshow/result_chocolate_cake.jpg" alt="Маффины с шоколадными каплями"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Маффины «Шоколадные капли»</h3>
@@ -85,7 +100,8 @@
             </article>
             <article class="grid__menu__card" data-id="6" data-title="Капкейки «Черничный чиз»"
                 data-short-desc="Ванильные капкейки с шапкой из нежного крема чиз и свежей голубикой." data-price="₽220"
-                data-desc="Легкие и воздушные ванильные капкейки, украшенные пышным сливочно-творожным кремом. Венчает композицию свежая голубика и легкая пудра — элегантный десерт для особого случая.">
+                data-desc="Легкие и воздушные ванильные капкейки, украшенные пышным сливочно-творожным кремом. Венчает композицию свежая голубика и легкая пудра — элегантный десерт для особого случая."
+                data-full-img="visuals/full_img/result_blue_berry_cupcakes_full.jpg">
                 <img src="visuals/img_preshow/result_blue_berry_cupcakes.jpg" alt="Капкейки с кремом чиз и голубикой"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Капкейки Черничный чиз»</h3>
@@ -94,7 +110,8 @@
             </article>
             <article class="grid__menu__card" data-id="7" data-title="Тарт «Земляничное наслаждение»"
                 data-short-desc="Песочный тарт с заварным кремом и свежей клубникой." data-price="₽320"
-                data-desc="Хрустящая песочная основа, наполненная нежным ванильным заварным кремом (патисьер). Сверху тарт украшен сочной нарезанной клубникой и фирменным сливочным кремом по краю.">
+                data-desc="Хрустящая песочная основа, наполненная нежным ванильным заварным кремом (патисьер). Сверху тарт украшен сочной нарезанной клубникой и фирменным сливочным кремом по краю."
+                data-full-img="visuals/full_img/result_straw_berry_waffle_full.jpg">
                 <img src="visuals/img_preshow/result_straw_berry_waffle.jpg" alt="Тарт со свежей клубникой и кремом"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Тарт «Земляничное наслаждение»</h3>
@@ -102,7 +119,8 @@
             </article>
             <article class="grid__menu__card" data-id="8" data-title="Ягодный тарт «Лесной сбор»"
                 data-short-desc="Тарт, щедро усыпанный миксом из свежих лесных ягод." data-price="₽350"
-                data-desc="Основа из песочного теста с легким кремом, поверх которой выложен изысканный микс из ежевики, малины, красной смородины и черники. Взрыв свежести и витаминов в каждом кусочке.">
+                data-desc="Основа из песочного теста с легким кремом, поверх которой выложен изысканный микс из ежевики, малины, красной смородины и черники. Взрыв свежести и витаминов в каждом кусочке."
+                data-full-img="visuals/full_img/result_berry_mix_cake_full.jpg">
                 <img src="visuals/img_preshow/result_berry_mix_cake.jpg" alt="Тарт с миксом лесных ягод"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Ягодный тарт «Лесной сбор»</h3>
@@ -110,7 +128,8 @@
             </article>
             <article class="grid__menu__card" data-id="9" data-title="Пудинг «Карамельная вишня»"
                 data-short-desc="Нежный ванильный пудинг в карамельном соусе с коктейльной вишней." data-price="₽250"
-                data-desc="Французский десерт — нежный ванильный пудинг, пропитанный карамельным соусом. Украшен шапкой из взбитых сливок, коктейльной вишней и фирменным шоколадным декором.">
+                data-desc="Французский десерт — нежный ванильный пудинг, пропитанный карамельным соусом. Украшен шапкой из взбитых сливок, коктейльной вишней и фирменным шоколадным декором."
+                data-full-img="visuals/full_img/result_jelly_cake_full.jpg">
                 <img src="visuals/img_preshow/result_jelly_cake.jpg" alt="Ванильный пудинг с карамелью и вишней"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Пудинг «Карамельная вишня»</h3>
@@ -118,7 +137,8 @@
             </article>
             <article class="grid__menu__card" data-id="10" data-title="Синнабоны «Классические»"
                 data-short-desc="Мягкие булочки с ароматной корицей и сливочной глазурью." data-price="₽190"
-                data-desc="Традиционные дрожжевые булочки, закрученные в спираль с корицей и тростниковым сахаром. Щедро политы нежным сливочно-сырным кремом, который буквально тает во рту.">
+                data-desc="Традиционные дрожжевые булочки, закрученные в спираль с корицей и тростниковым сахаром. Щедро политы нежным сливочно-сырным кремом, который буквально тает во рту."
+                data-full-img="visuals/full_img/result_cinamonroll_full.jpg">
                 <img src="visuals/img_preshow/result_cinamonroll.jpg" alt="Булочки синнабон с корицей и глазурью"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Синнабоны «Классические»</h3>
@@ -126,7 +146,8 @@
             </article>
             <article class="grid__menu__card" data-id="11" data-title="Печенье «Американское»"
                 data-short-desc="Классическое печенье с большим количеством шоколадных капель." data-price="₽90"
-                data-desc="Золотистое песочное печенье с щедрой порцией шоколадных капель. Хрустящее по краям и мягкое в центре — идеально к стакану холодного молока.">
+                data-desc="Золотистое песочное печенье с щедрой порцией шоколадных капель. Хрустящее по краям и мягкое в центре — идеально к стакану холодного молока."
+                data-full-img="visuals/full_img/result_cookies_full.jpg">
                 <img src="visuals/img_preshow/result_cookies.jpg" alt="Шоколадное печенье с каплями шоколада"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Печенье «Американское»</h3>
@@ -134,20 +155,34 @@
             </article>
             <article class="grid__menu__card" data-id="12" data-title="Панкейки «Облако»"
                 data-short-desc="Пышные японские панкейки с карамельным сиропом и маслом." data-price="₽420"
-                data-desc="Воздушные, как облако, японские панкейки на основе взбитых белков. Подаются с кусочком сливочного масла и карамельным сиропом. Невероятно нежная и пористая текстура.">
+                data-desc="Воздушные, как облако, японские панкейки на основе взбитых белков. Подаются с кусочком сливочного масла и карамельным сиропом. Невероятно нежная и пористая текстура."
+                data-full-img="visuals/full_img/result_pancakes_full.jpg">
                 <img src="visuals/img_preshow/result_pancakes.jpg" alt="Пышные панкейки с маслом и сиропом"
                     class="grid__menu__card__img">
                 <h3 class="grid__menu__card__title">Панкейки «Облако»</h3>
                 <p class="grid__menu__card__desc">Пышные японские панкейки с карамельным сиропом и маслом.</p>
             </article>
         </section>
+
+        <div id="cart-modal" class="modal-overlay" style="display: none;">
+            <div class="modal-content">
+                <h2>Ваш заказ</h2>
+                <ul id="cart-list" style="list-style: none; padding: 0; margin: 20px 0;">
+                </ul>
+                <h3 style="margin-bottom: 20px;">Итого: <span id="cart-total">0</span> ₽</h3>
+                <div class = "modal__buttons">
+                    <button id="btn-confirm-order">Confirm</button>
+                    <button id="btn-close-cart" style="width: 100%;">Cancel</button>
+                </div>
+            </div>
+        </div>
     </main>
 
     <footer class="container">
         <h3 class="footer__text">©CakeCraft</h3>
         <address class="footer__text__2">CakeCraft_official@gmail.com</address>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 
 </html>
