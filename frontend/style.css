@@ -6,10 +6,15 @@
     box-sizing: border-box;
 }
 
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
 body {
     font-family: 'Inter';
     font-weight: 400;
-    overflow-x: hidden;
 }
 
 a {
@@ -414,6 +419,43 @@ header nav ul li a {
     border-radius: 12px;
 }
 
+.floating-profile-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    z-index: 99999;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+    will-change: transform;
+}
+
+.logout-btn {
+    font-weight: 325;
+    background-color: black;
+    border-radius: 12px;
+    color: white;
+    font-size: 20px;
+    padding: 15px 30px;
+    cursor: pointer;
+    border: none;
+    margin-bottom: 40px;
+    transition: opacity 0.3s;
+}
+
+.logout-btn:hover {
+    opacity: 0.8;
+}
+
 @media (max-width: 768px) {
 
     header.container {
@@ -509,5 +551,12 @@ header nav ul li a {
         width: 100%;
         padding: 15px;
         font-size: 18px;
+    }
+
+    .floating-profile-btn {
+        bottom: 15px;
+        right: 15px;
+        padding: 10px 16px;
+        font-size: 14px;
     }
 }

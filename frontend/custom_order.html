@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link rel="shortcut icon" href="visuals/favicon.png" type="image/x-icon">
     <title>CakeCraft_menu</title>
 </head>
+
 <body>
     <header class="container">
         <img src="visuals/result_logo (1).png" alt="">
@@ -29,15 +31,18 @@
         <section class="container grid container__customize">
             <article class="grid__card">
                 <img src="visuals/custom_made_img/custom_2_resized.jpg" alt="">
-                <p class="text__info">Перед вами пример одной из наших работ фишкой которой являеться кастомня надпись и уникальные декорации!</p>
+                <p class="text__info">Перед вами пример одной из наших работ фишкой которой являеться кастомня надпись и
+                    уникальные декорации!</p>
             </article>
             <article class="grid__card">
                 <img src="visuals/custom_made_img/custom_3_resized.jpg" alt="">
-                <p class="text__info">Эта работа в свою очередь отличаеться уникальным рисунком (да мы можем и такое!)</p>
+                <p class="text__info">Эта работа в свою очередь отличаеться уникальным рисунком (да мы можем и такое!)
+                </p>
             </article>
             <article class="grid__card">
                 <img src="visuals/custom_made_img/custom_4_resized.jpg" alt="">
-                <p class="text__info">Здесь вы можете видеть совершенно уникальную форму и тематику, которую выбрал наш клиент.</p>
+                <p class="text__info">Здесь вы можете видеть совершенно уникальную форму и тематику, которую выбрал наш
+                    клиент.</p>
             </article>
         </section>
         <section class="container grid__hero">
@@ -46,11 +51,13 @@
                     <fieldset class="custom__form__group">
                         <legend class="title__small">Выберите коржи</legend>
                         <div class="radio__group">
-                            <input class="form__text" type="radio" id="base-vanilla" name="cake_base" value="vanilla" checked>
+                            <input class="form__text" type="radio" id="base-vanilla" name="cake_base" value="vanilla"
+                                checked>
                             <label class="form__text" for="base-vanilla">Классический ванильный</label>
                         </div>
                         <div class="radio__group">
-                            <input class="form__text" type="radio" id="base-chocolate" name="cake_base" value="chocolate">
+                            <input class="form__text" type="radio" id="base-chocolate" name="cake_base"
+                                value="chocolate">
                             <label class="form__text" for="base-chocolate">Шоколадный</label>
                         </div>
                         <div class="radio__group">
@@ -65,20 +72,20 @@
                     <fieldset class="custom__form__group">
                         <legend class="title__small">Параметры торта</legend>
                         <label class="form__text" for="layers-count">Количество слоев (от 1 до 5)</label>
-                        <input type="number" id="layers-count" name="layers" 
-                        min="1" max="5" value="2" required class="form__text borders__design">
+                        <input type="number" id="layers-count" name="layers" min="1" max="5" value="2" required
+                            class="form__text borders__design">
                     </fieldset>
                     <fieldset class="custom__form__group">
                         <legend class="title__small">Декор и надпись</legend>
                         <label class="form__text" for="inscription-text">Текст надписи (если нужна)</label>
-                        <input type="text" id="inscription-text" name="inscription_text" 
-                        placeholder="Например: С днём рождения, Аня!" class="form__text borders__design">
+                        <input type="text" id="inscription-text" name="inscription_text"
+                            placeholder="Например: С днём рождения, Аня!" class="form__text borders__design">
                     </fieldset>
                     <div class="custom__form__group">
                         <label class="form__text" for="custom-details">Опишите заказ</label>
                         <textarea id="custom-details" name="details" rows="5" required
-                        placeholder="Опишите фигурки, цвета, вкусовые предпочтения, аллергии или прикрепите ссылку на референс..." 
-                        class="form__text borders__design"></textarea>
+                            placeholder="Опишите фигурки, цвета, вкусовые предпочтения, аллергии или прикрепите ссылку на референс..."
+                            class="form__text borders__design"></textarea>
                     </div>
                     <button type="submit" class="btn-submit">Submit</button>
                 </form>
@@ -90,7 +97,33 @@
         <h3 class="footer__text">©CakeCraft</h3>
         <address class="footer__text__2">CakeCraft_official@gmail.com</address>
     </footer>
+
+    <button onclick="toggleAuth()" class="floating-profile-btn">Профиль</button>
+
+    <!-- Модальное окно авторизации -->
+    <div id="auth-modal"
+        style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 1000; justify-content: center; align-items: center;">
+        <div
+            style="background: white; padding: 30px; border-radius: 12px; width: 90%; max-width: 400px; box-sizing: border-box;">
+            <h2 id="auth-title" style="margin-bottom: 20px; font-size: 28px;">Вход</h2>
+
+            <input type="text" id="auth-username" placeholder="Логин"
+                style="width: 100%; padding: 12px; margin-bottom: 15px; border: 2px solid grey; border-radius: 8px; font-size: 16px; box-sizing: border-box;">
+            <input type="password" id="auth-password" placeholder="Пароль"
+                style="width: 100%; padding: 12px; margin-bottom: 15px; border: 2px solid grey; border-radius: 8px; font-size: 16px; box-sizing: border-box;">
+
+            <p id="auth-error" style="color: red; margin-bottom: 15px; font-size: 14px;"></p>
+
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+                <button id="auth-submit-btn" onclick="submitAuth()" style="padding: 15px; background: black; color: white; border: none; border-radius: 8px; font-size: 18px; cursor: pointer;">Войти</button>
+                <button id="auth-toggle-btn" onclick="switchAuthMode()" style="padding: 15px; background: #cccbcb; color: black; border: none; border-radius: 8px; font-size: 18px; cursor: pointer;">Регистрация</button>
+                <button onclick="toggleAuth()" style="padding: 10px; background: none; border: none; color: gray; text-decoration: underline; cursor: pointer;">Закрыть</button>
+            </div>
+        </div>
+    </div>
     <script src="script_form.js"></script>
-    
+    <script src="script.js"></script>
+
 </body>
+
 </html>

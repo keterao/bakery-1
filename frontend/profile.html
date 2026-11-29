@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | CakeCraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="container">
+        <img src="visuals/result_logo (1).png" alt="Логотип">
+        <nav class="header__nav">
+            <ul class="list__style">
+                <li><a href="main_page.html">На главную</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="booking.html">Забронировать</a></li>
+                <li><a href="custom_order.html">Кастом</a></li>
+                <li><a href="feedback.html">Обратная связь</a></li>
+                <li><a href="profile.html" style="font-weight: bold;">Личный кабинет</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container container__customize">
+        <h1 class="main__title">Личный кабинет</h1>
+        <h2 id="welcome-msg" class="title">Загрузка...</h2>
+
+        <button onclick="logout()" class="logout-btn">Выйти из аккаунта</button>
+
+        <div class="grid" style="grid-template-columns: 1fr; gap: 40px;">
+            <section>
+                <h3 class="title__small" style="border-bottom: 2px solid #ccc; padding-bottom: 10px;">Мои бронирования
+                </h3>
+                <div id="my-bookings" class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                </div>
+            </section>
+
+            <section>
+                <h3 class="title__small" style="border-bottom: 2px solid #ccc; padding-bottom: 10px;">Мои заказы (Меню)
+                </h3>
+                <div id="my-menu-orders" class="grid"
+                    style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));"></div>
+            </section>
+
+            <section>
+                <h3 class="title__small" style="border-bottom: 2px solid #ccc; padding-bottom: 10px;">Мои кастомные
+                    заказы</h3>
+                <div id="my-custom-orders" class="grid"
+                    style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="container">
+        <h3 class="footer__text">©CakeCraft</h3>
+        <address class="footer__text__2">CakeCraft_official@gmail.com</address>
+    </footer>
+
+    <script src="profile.js"></script>
+</body>
+
+</html>
