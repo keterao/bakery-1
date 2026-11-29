@@ -1,15 +1,17 @@
+---
 meta:
   environment: docker
   toolchain:
     name: docker
+    version: latest
 build:
   dockerfile: Dockerfile
   skip: false
 run:
+  persistenceMount: /data
   image: null
   command: null
   args: null
-  persistenceMount: /data
   containerPort: 8000
   singleton: true
   zeroDowntime: false
