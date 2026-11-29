@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CakeCraft</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="visuals/favicon.png" type="image/x-icon">
+    <title>CakeCraft_menu</title>
+</head>
+
+<body>
+    <header class="container">
+        <img src="visuals/result_logo (1).png" alt="">
+        <nav class="header__nav">
+            <ul class="list__style">
+                <li><a href="main_page.html">На главную</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="booking.html">Забронировать столик</a></li>
+                <li><a href="custom_order.html">Заказать кастом</a></li>
+                <li><a href="feedback.html">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="container">
+            <h1 class="main__title">Забронировать столик</h1>
+            <p class="text__info__uniq">Выберите любое понравившееся место</p>
+            <img class="hero__img" src="visuals/booking_resized.jpg" alt="">
+        </section>
+        <section class="container">
+            <form class="booking__form" action="#" method="post">
+                <fieldset class="booking__form__field">
+                    <legend class="title__small"> Ваши данные</legend>
+                    <label class="form__text" for="client-name">Ваше имя</label>
+                    <input type="text" id="client-name" name="client_name" placeholder="Например, Анна" required
+                        class="form__text borders__design">
+
+                    <label class="form__text" for="client-phone">Телефон для связи</label>
+                    <input type="tel" id="client-phone" name="client_phone" placeholder="+7 (___) ___-__-__" required
+                        class="form__text borders__design">
+                </fieldset>
+                <fieldset class="booking__form__field">
+                    <legend class="title__small">Детали брони</legend>
+
+
+                    <label class="form__text" for="table-number">Номер столика</label>
+                    <select id="table-number" name="table_id" required class="form__text borders__design">
+                        <option value="" disabled selected>Выберите столик</option>
+                        <option value="1">Столик №1</option>
+                        <option value="2">Столик №2</option>
+                        <option value="3">Столик №3</option>
+                        <option value="4">Столик №4</option>
+                        <option value="5">Столик №5</option>
+                        <option value="6">Столик №6</option>
+                        <option value="7">Столик №7</option>
+                        <option value="8">Столик №8</option>
+                    </select>
+
+                    <label class="form__text" for="booking-date">Дата визита</label>
+                    <input type="date" id="booking-date" name="booking_date" required
+                        class="form__text borders__design">
+
+                    <label class="form__text" for="booking-time">Время</label>
+                    <input type="time" id="booking-time" name="booking_time" min="10:00" max="20:30" required
+                        class="form__text borders__design">
+                    <small class="hint">Мы работаем с 10:00 до 21:00. Последняя бронь в 20:30.</small>
+                </fieldset>
+                <button type="submit" class="btn-submit">Book</button>
+            </form>
+        </section>
+    </main>
+    <footer class="container">
+        <h3 class="footer__text">©CakeCraft</h3>
+        <address class="footer__text__2">CakeCraft_official@gmail.com</address>
+    </footer>
+    <!-- Кнопка вызова авторизации -->
+    <button onclick="toggleAuth()" class="floating-profile-btn">Профиль</button>
+
+    <!-- Модальное окно авторизации -->
+    <div id="auth-modal"
+        style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 1000; justify-content: center; align-items: center;">
+        <div
+            style="background: white; padding: 30px; border-radius: 12px; width: 90%; max-width: 400px; box-sizing: border-box;">
+            <h2 id="auth-title" style="margin-bottom: 20px; font-size: 28px;">Вход</h2>
+
+            <input type="text" id="auth-username" placeholder="Логин"
+                style="width: 100%; padding: 12px; margin-bottom: 15px; border: 2px solid grey; border-radius: 8px; font-size: 16px; box-sizing: border-box;">
+            <input type="password" id="auth-password" placeholder="Пароль"
+                style="width: 100%; padding: 12px; margin-bottom: 15px; border: 2px solid grey; border-radius: 8px; font-size: 16px; box-sizing: border-box;">
+
+            <p id="auth-error" style="color: red; margin-bottom: 15px; font-size: 14px;"></p>
+
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+                <button id="auth-submit-btn" onclick="submitAuth()" style="padding: 15px; background: black; color: white; border: none; border-radius: 8px; font-size: 18px; cursor: pointer;">Войти</button>
+                <button id="auth-toggle-btn" onclick="switchAuthMode()" style="padding: 15px; background: #cccbcb; color: black; border: none; border-radius: 8px; font-size: 18px; cursor: pointer;">Регистрация</button>
+                <button onclick="toggleAuth()" style="padding: 10px; background: none; border: none; color: gray; text-decoration: underline; cursor: pointer;">Закрыть</button>
+            </div>
+        </div>
+    </div>
+    <script src="script_form.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
